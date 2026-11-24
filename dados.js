@@ -82,7 +82,7 @@ const bancoDeDados = {
             </ul>
             <h3><img src="Habilidades e Perks/Orisa - Fortificar.png" class="icone-habilidade"> FORTIFICAR</h3>
             <ul>
-                <li>Orisa agora acumula o dano recebido durante o fortificar, liberando 100% do dano acumulado como cura instantânea num raio de 8m.</li>
+                <li>Enquanto o Fortificar está ativo, 100% do dano recebido por ela (já após a redução de 45% da habilidade e a mitigação da armadura) é refletido de volta para o atacante, independentemente da distância.</li>
             </ul>
             <h3><img src="Habilidades e Perks/Orisa - Giro do Dardo.png" class="icone-habilidade"> GIRO DO DARDO</h3>
             <ul>
@@ -249,7 +249,7 @@ const bancoDeDados = {
             </ul>
             <h3><img src="Habilidades e Perks/Mauga - Mano a Mano.png" class="icone-habilidade"> MANO A MANO</h3>
             <ul>
-                <li>Reseta a Sobrecarga Cardíaca.</li>
+                <li>Incendeia automaticamente os inimigos próximos.</li>
             </ul>
         `
     },
@@ -318,9 +318,9 @@ const bancoDeDados = {
                 <li>Vida base reduzida de 400 para 250. Total: 550.</li>
                 <li>Geração de suprema por combate reduzido em 15%.</li>
             </ul>
-            <h3>ROBUZTEZ (SUBFUNÇÃO)</h3>
+            <h3><img src="Habilidades e Perks/Brigitte - Inspirar.png" class="icone-habilidade"> INSPIRADO (NOVA PASSIVA)</h3>
             <ul>
-                <li>Resistência a repulsão do Reinhardt aumentada de 40% para 75%.</li>
+                <li>A cada 250 de dano recebido no corpo (sem contar o escudo), ele libera uma aura de cura em um raio de 20 metros para os aliados, aplicando 25 de cura instantânea + 75 ao longo de 3 segundos (total de 100 de cura). Caso receba mais 250 de dano em sequência, a cura instantânea repete e a cura ao longo do tempo é reiniciada.</li>
             </ul>
         `
     },
@@ -477,8 +477,7 @@ const bancoDeDados = {
             </ul>
             <h3><img src="Habilidades e Perks/Genji - Desviar.png" class="icone-habilidade"> DESVIAR</h3>
             <ul>
-                <li>Tempo de recarga aumentado de 8 para 10s.</li>
-                <li>Todo dano defletido será aumentado em 50%.</li>
+                <li>Todo dano e cura defletido serão aumentados em 50%.</li>
             </ul>
         `
     },
@@ -635,8 +634,17 @@ const bancoDeDados = {
         texto: `
             <h3>VIDA</h3>
             <ul>
-                <li>Vida máxima reduzida de 225 para 100.</li>
-                <li>Escudos aumentados de 0 para 100. Total: 200.</li>
+                <li>Vida máxima reduzida de 225 para 200.</li>
+                <li>Escudos aumentados de 0 para 75. Total: 275.</li>
+            </ul>
+            <h3><img src="Habilidades e Perks/Widowmaker - Beijo da Viúva.png" class="icone-habilidade"> BEIJO DA VIÚVA</h3>
+            <ul>
+                <li>Munição aumentada de 35 para 56.</li>
+            </ul>
+            <h3><img src="Habilidades e Perks/Widowmaker - Mirar.png" class="icone-habilidade"> MIRAR </h3>
+            <ul>
+                <li>Enquanto estiver mirando, Widowmaker perderá os seus escudos (ficando com 200 de vida). Ao sair da mira, os escudos não vêm cheios e precisam ser regenerados ou curados.</li>
+                <li>Munição gasta aumentada de 5 para 8.</li> 
             </ul>
             <h3><img src="Habilidades e Perks/Widowmaker - Mina Venenosa.png" class="icone-habilidade"> MINA VENENOSA</h3>
             <ul>
