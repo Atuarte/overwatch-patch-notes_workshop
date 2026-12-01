@@ -11,12 +11,13 @@ const bancoDeDados = {
                 <li>Tamanho e hitbox aumentados em 3%.</li>
                 <li>Velocidade de movimento aumentada de 5,5 para 6,05 (10%).</li>
                 <li>Vida base reduzida de 350 para 200. Total: 525.</li>
-                <li>Geração de suprema passivamente aumenta em 50%.</li>
+                <li>Geração de suprema passivamente aumenta em 100%.</li>
+                <li>Geração de suprema por combate reduzida em 25%.</li>
             </ul>
             <h3><img src="Habilidades e Perks/D.Va - Matriz de Defesa.png" class="icone-habilidade"> MATRIZ DE DEFESA</h3>
             <ul>
-                <li>Taxa de recarga reduzida em 85%.</li>
-                <li>15% de todo o dano causado pela D.Va vira recurso para a Matriz de Defesa.</li>
+                <li>Taxa de recarga reduzida em 75%.</li>
+                <li>25% de todo o dano causado pela D.Va vira recurso para a Matriz de Defesa.</li>
             </ul>
             <h3><img src="Habilidades e Perks/D.Va - Propulsores.png" class="icone-habilidade"> PROPULSORES</h3>
             <ul>
@@ -99,6 +100,64 @@ const bancoDeDados = {
             </ul>
         `
     },
+    "Pharah": {
+        img: "Imagem dos Heróis/Pharah.png",
+        texto: `
+            <h3>A Pharah foi adicionada aos tanques ofensivos.</h3>
+            <h3><img src="Habilidades e Perks/Ícone Ofensivos.png" class="icone-habilidade"> OFENSIVA</h3>
+            <ul>
+                <li>Tamanho e hitbox aumentados em 20%.</li>
+                <li>Vida aumentada de 225 para 400.</li>
+                <li>Velocidade de movimento aumentada de 5,5 para 6,05 (10%).</li>
+                <li>Pharah recebe a passiva reconhecimento dos dps's</li>
+            </ul>
+
+            <h3><img src="Habilidades e Perks/Pharah - Lançador de Foguetes.png" class="icone-habilidade"> LANÇADOR DE FOGUETES</h3>
+            <ul>
+                <li>Dano de impacto reduzido de 120 para 90 e de 80-25 para 60-18,75 em área.</li>
+                <li>Velocidade do projétil aumentado de 40m/s para 80m/s.</li>
+                <li>Repulsão causada aumenatada em 10%.</li>
+            </ul>
+
+            <h3><img src="Habilidades e Perks/Pharah - Suspensão a Jato.png" class="icone-habilidade"> SUSPENSÃO A JATO</h3>
+            <ul>
+                <li>Aceleração escalar vertical reduzida em 60%.</li>
+                <li>Taxa de recarga reduzida em 75%.</li>
+                <li>Tempo máximo aumentado em 50%.</li>
+                <li>Não recebe mais combustível extra acima de 100%.</li>
+            </ul>
+
+            <h3><img src="Habilidades e Perks/Pharah - Salto Foguete.png" class="icone-habilidade"> SALTO FOGUETE</h3>
+            <ul>
+                <li>Aceleração escalar aumentada em 10%.</li>
+                <li>Tempo de recarga reduzido de 14s para 12,6s.</li>
+            </ul>
+
+            <h3><img src="Habilidades e Perks/Pharah - Explosão Concussiva.png" class="icone-habilidade"> EXPLOSÃO CONCUSSIVA</h3>
+            <ul>
+                <li>Tempo de recarga aumentado de 8s para 16s.</li>
+                <li>Dano do acerto direto reduzido de 30 para 22,5.</li>
+                <li>Agora incendeia os inimigos causando 20 de dano por segundo no total de 5 segundos (totalizando 100 de dano).</li>
+                <li>Velocidade do projétil aumentada de 60m/s para 120m/s.</li>
+            </ul>
+
+            <h3><img src="Habilidades e Perks/Pharah - Bombardeio.png" class="icone-habilidade"> BOMBARDEIO</h3>
+            <ul>
+                <li>Dano de impacto reduzido de 35 para 26,25 e de 25-8 para 18,75-6 em área.</li>
+                <li>Velocidade do projétil aumentada de 45m/s para 90m/s.</li>
+            </ul>
+
+            <h3><img src="Habilidades e Perks/Pharah - Força Concussiva.png" class="icone-habilidade"> FORÇA CONCUSSIVA - PERK MENOR</h3>
+            <ul>
+                <li>Dano reduzido de 30 para 22,5.</li>
+            </ul>
+
+            <h3><img src="Habilidades e Perks/Pharah - Reserva de Combustível.png" class="icone-habilidade"> RESERVA DE COMBUSTÍVEL - PERK MAIOR</h3>
+            <ul>
+                <li>Com a perk ativa, a Pharah consegue ganhar o combustível extra acima dos 100%.</li>
+            </ul>
+        `
+    },
     "Rainha Junker": {
         img: "Imagem dos Heróis/Rainha Junker.png",
         texto: `
@@ -118,8 +177,8 @@ const bancoDeDados = {
             </ul>
             <h3><img src="Habilidades e Perks/Rainha Junker - Carnificina.png" class="icone-habilidade"> CARNIFICINA</h3>
             <ul>
-                <li>Nova mecânica: O impacto inicial do machado agora causa dano adicional instantâneo equivalente a 15% da vida máxima do alvo atingido.</li>
-                <li>Tempo de recarga aumentado de 9 para 10,8 segundos (120%).</li>
+                <li>O machado agora causa um bônus de 17% da vida máxima do alvo.</li>
+                <li>Tempo de recarga aumentado de 7 para 10,5 segundos.</li>
             </ul>
         `
     },
@@ -184,7 +243,7 @@ const bancoDeDados = {
             </ul>
             <h3><img src="Habilidades e Perks/Wrecking Ball - Passiva.png" class="icone-habilidade"> PASSIVA NOVA</h3>
             <ul>
-                <li>Quando Wrecking Ball chegar à 1 ou menos de vida, ao invés de morrer, ele fica derrubado por 2,5s, cura 100 de vida instantaneamente, cura 20% da vida máxima a cada 1s com duração máxima de 2,5s e reseta o tempo de recarga dos Escudos Adaptativos, mas, depois disso, ele poderá morrer normalmente. Reseta toda a vez que ele renascer.</li>
+                <li>Quando Wrecking Ball chegar à 1 ou menos de vida, ao invés de morrer, ele fica derrubado por 2,5s, cura 125 de vida instantaneamente, cura 20% da vida máxima a cada 1s com duração máxima de 2,5s e reseta o tempo de recarga dos Escudos Adaptativos, mas, depois disso, ele poderá morrer normalmente. Reseta toda a vez que ele renascer.</li>
             </ul>
         `
     },
@@ -201,10 +260,6 @@ const bancoDeDados = {
                 <li>Vida base reduzida de 425 para 275. Total: 525.</li>
                 <li>Geração de suprema por combate reduzido em 15%.</li>
                 <li>Geração de suprema passivamente aumenta em 50%.</li>
-            </ul>
-            <h3><img src="Habilidades e Perks/D.Mon - Chamar Mecha.png" class="icone-habilidade"> CHAMAR MECHA</h3>
-            <ul>
-                <li>D.Mon agora sempre nascerá e renascerá sem seu Mecha.</li>
             </ul>
         `
     },
@@ -320,7 +375,12 @@ const bancoDeDados = {
             </ul>
             <h3><img src="Habilidades e Perks/Brigitte - Inspirar.png" class="icone-habilidade"> INSPIRADO (NOVA PASSIVA)</h3>
             <ul>
-                <li>A cada 250 de dano recebido no corpo (sem contar o escudo), ele libera uma aura de cura em um raio de 20 metros para os aliados, aplicando 25 de cura instantânea + 75 ao longo de 3 segundos (total de 100 de cura). Caso receba mais 250 de dano em sequência, a cura instantânea repete e a cura ao longo do tempo é reiniciada.</li>
+                <li>A cada 250 de dano recebido, ele libera uma aura de cura em um raio de 20 metros para os aliados, aplicando 15 de cura instantânea + 60 ao longo de 3 segundos (total de 75 de cura). Caso receba mais 250 de dano em sequência, a cura instantânea repete e a cura ao longo do tempo é reiniciada.</li>
+            </ul>
+
+            <h3><img src="Habilidades e Perks/Reinhardt - Abalo Terrestre.png" class="icone-habilidade"> ABALO TERRESTRE</h3>
+            <ul>
+                <li>Inimigos atingidos agora tem suas HUD's de habilidades, mortes e retículo desativados.</li>
             </ul>
         `
     },
@@ -385,17 +445,6 @@ const bancoDeDados = {
     "Ashe": {
         img: "Imagem dos Heróis/Ashe.png",
         texto: `
-            <h3><img src="Habilidades e Perks/Ashe - Víbora.png" class="icone-habilidade"> VÍBORA</h3>
-            <ul>
-                <li>Acertos críticos devolvem 1 de munição.</li>
-            </ul>
-            <h3><img src="Habilidades e Perks/Ashe - Mirar.png" class="icone-habilidade" style="height: 40px;"> MIRAR</h3>
-            <ul>
-                <li>Tiros consomem 2 de munição.</li>
-                <li>Acertos críticos consomem 1 de munição.</li>
-                <li>Dano aumentado de 75 para 100.</li>
-                <li>Multiplicador de dano crítico reduzido de 2.0x para 1.5x</li>
-            </ul>
             <h3><img src="Habilidades e Perks/Ashe - B.O.B..png" class="icone-habilidade"> B.O.B.</h3>
             <ul>
                 <li>Duração máxima aumentada de 10 para 12 segundos.</li>
@@ -420,7 +469,7 @@ const bancoDeDados = {
             <ul>
                 <li>Dano reduzido de 75 para 60.</li>
                 <li>Tempo de recarga aumentado de 12 para 15 segundos.</li>
-                <li>Desabilita a HUD dos inimigos por 1,2 segundos. O alvo receberá um efeito de "cegueira" temporária.</li>
+                <li>Inimigos atingidos agora tem suas HUD's de habilidades, mortes e retículo desativados por 1,2 segundos. O alvo receberá um efeito de "cegueira" temporária.</li>
                 <li>Cassidy aplica um micro-stun de 0,016s (1 frame do jogo) cancelando algumas habilidades.</li>
             </ul>
             <h3><img src="Habilidades e Perks/Cassidy - Tiro Certeiro.png" class="icone-habilidade"> TIRO CERTEIRO</h3>
@@ -481,33 +530,12 @@ const bancoDeDados = {
             </ul>
         `
     },
-    "Pharah": {
-        img: "Imagem dos Heróis/Pharah.png",
-        texto: `
-            <h3><img src="Habilidades e Perks/Ícone Duelistas.png" class="icone-habilidade"> DUELISTA</h3>
-            <ul>
-                <li>Vida reduzida de 225 para 200.</li>
-            </ul>
-
-            <h3><img src="Habilidades e Perks/Pharah - Suspensão a Jato.png" class="icone-habilidade"> SUSPENSÃO A JATO</h3>
-            <ul>
-                <li>Aceleração escalar vertical aumentada em 20%.</li>
-                <li>Taxa de recarga aumentada em 20%.</li>
-                <li>Tempo máximo aumentado em 20%.</li>
-            </ul>
-
-            <h3><img src="Habilidades e Perks/Pharah - Salto Foguete.png" class="icone-habilidade"> SALTO FOGUETE</h3>
-            <ul>
-                <li>Aceleração escalar aumentada em 20%.</li>
-            </ul>
-        `
-    },
     "Reaper": {
         img: "Imagem dos Heróis/Reaper.png",
         texto: `
             <h3><img src="Habilidades e Perks/Ícone Duelistas.png" class="icone-habilidade"> DUELISTA</h3>
             <ul>
-                <li>Vida reduzida de 275 para 250.</li>
+                <li>Vida reduzida de 300 para 275.</li>
             </ul>
         `
     },
@@ -674,6 +702,10 @@ const bancoDeDados = {
             <ul>
                 <li>Enquanto Ana estiver no modo sem mira, ela ganha 20% de roubo de vida. Não se aplica enquanto estiver mirando!</li>
             </ul>
+            <h3><img src="Habilidades e Perks/Ana - Dardo Sonífero.png" class="icone-habilidade"> DARDO SONÍFERO</h3>
+            <ul>
+                <li>Inimigos atingidos agora tem suas HUD's de habilidades, mortes e retículo desativados.</li>
+            </ul>
         `
     },
     "Baptiste": {
@@ -699,8 +731,7 @@ const bancoDeDados = {
             <h3><img src="Habilidades e Perks/Brigitte - Inspirar.png" class="icone-habilidade"> INSPIRAR (PASSIVA)</h3>
             <ul>
                 <li>A área do Inspirar agora fica visível para toda a sua equipe.</li>
-                <li>20% do dano causado vira cura extra na área do Inspirar.</li>
-                <li>Aliados na área recebem 30% a menos de repulsão.</li>
+                <li>10% do dano causado vira cura extra na área do Inspirar.</li>
             </ul>
             <h3><img src="Habilidades e Perks/Brigitte - Golpe de Escudo.png" class="icone-habilidade"> GOLPE DE ESCUDO</h3>
             <ul>
@@ -710,9 +741,8 @@ const bancoDeDados = {
             </ul>
             <h3><img src="Habilidades e Perks/Brigitte - Disparo Açoitador.png" class="icone-habilidade"> DISPARO AÇOITADOR</h3>
             <ul>
-                <li>Repulsão causada aumentada em 10%.</li>
+                <li>Repulsão causada aumentada em 20%.</li>
                 <li>Tempo de recarga aumentado de 4 para 5 segundos.</li>
-                <li>Cancela habilidades de movimentação.</li>
             </ul>
             <h3><img src="Habilidades e Perks/Brigitte - Kit de Reparos.png" class="icone-habilidade"> KIT DE REPAROS</h3>
             <ul>
@@ -733,7 +763,7 @@ const bancoDeDados = {
         texto: `
             <h3><img src="Habilidades e Perks/Illari - Rifle Solar.png" class="icone-habilidade"> RIFLE SOLAR</h3>
             <ul>
-                <li>Multiplicador de dano critico aumentado de 1.5x para 2x (headshot mínimo de 50 e máximo de 150).</li>
+                <li>Dano mínimo aumentado de 25 para 26,7 e máximo aumentado de 75 para 80.</li>
             </ul>
             <h3><img src="Habilidades e Perks/Illari - Disparo Secundário.png" class="icone-habilidade" style="height: 40px;"> DISPARO SECUNDÁRIO</h3>
             <ul>
@@ -747,17 +777,7 @@ const bancoDeDados = {
             <ul>
                 <li>Cura a Illari em 25 de vida por segundo.</li>
                 <li>Incendeia inimigos, mas não aplica dano extra.</li>
-                <li>Todo dano da suprema desabilita a HUD dos inimigos por 0.5 segundo.</li>
-            </ul>
-        `
-    },
-    "Jetpack Cat": {
-        img: "Imagem dos Heróis/Jetpack Cat.png",
-        texto: `
-            <h3>VIDA</h3>
-            <ul>
-                <li>Vida reduzida de 225 para 100.</li>
-                <li>Escudos aumentados de 0 para 100. Total: 200.</li>
+                <li>Todo dano da suprema desabilita as HUD's das habilidades, mortes e retículo dos inimigos por 0.5 segundo.</li>
             </ul>
         `
     },
@@ -791,9 +811,9 @@ const bancoDeDados = {
 
         <h3><img src="Habilidades e Perks/Kiriko - Kunai.png" class="icone-habilidade"> KUNAI</h3>
             <ul>
+                <li>Dano reduzido de 60 para 51.</li>
                 <li>Velocidade do projétil aumentada de 90m/s para 135m/s (50%).</li>
-                <li>Cada kunai acertada no corpo reduz em 1s o tempo de recarga do Suzu de Proteção. Na cabeça, reduz em 2s.</li>
-
+                <li>Cada kunai acertada no corpo reduz em 1,25s o tempo de recarga do Suzu de Proteção. Na cabeça, reduz em 2,5s.</li>
             </ul>
 
         <h3><img src="Habilidades e Perks/Kiriko - Passo Rápido.png" class="icone-habilidade"> PASSO RÁPIDO</h3>
@@ -834,19 +854,6 @@ const bancoDeDados = {
     "Lúcio": {
         img: "Imagem dos Heróis/Lúcio.png",
         texto: `
-            <h3>VIDA</h3>
-            <ul>
-                <li>50 de vida foram convertidos em escudos.</li>
-            </ul>
-            <h3><img src="Habilidades e Perks/Lúcio - Transição.png" class="icone-habilidade"> TRANSIÇÃO</h3>
-            <ul>
-                <li>Cura para os aliados reduzida de 20 para 16 e para o Lúcio reduzida de 12 para 9,6 por segundo.</li>
-            </ul>
-            <h3><img src="Habilidades e Perks/Lúcio - Solta o Som.png" class="icone-habilidade"> SOLTA O SOM</h3>
-            <ul>
-                <li>Cura reduzida de 56 para 44,8 por segundo.</li>
-                <li>Aliados dentro da área da Transição receberão 100 de escudos decrescentes ao longo de 5s.</li>
-            </ul>
             <h3><img src="Habilidades e Perks/Lúcio - Barreira de Som.png" class="icone-habilidade"> BARREIRA DE SOM</h3>
             <ul>
                 <li>Agora recupera 100% da vida de todos os aliados instantaneamente.</li>
@@ -917,8 +924,7 @@ const bancoDeDados = {
     texto: `
         <h3><img src="Habilidades e Perks/Sombra - PEM.png" class="icone-habilidade"> PEM</h3>
         <ul>
-            <li>Desabilita a HUD dos inimigos por 6 segundos.</li>
-            <li>Inimigos hackeados têm suas munições zeradas.</li>
+            <li>Inimigos atingidos agora tem suas HUD's de habilidades, mortes e retículo desativados por 8 segundos.</li>
             <li>Drena 25% da carga da suprema dos inimigos atingidos.</li>
         </ul>
     `
@@ -946,17 +952,12 @@ const bancoDeDados = {
             </ul>
             <h3><img src="Habilidades e Perks/Zenyatta - Orbe da Destruição.png" class="icone-habilidade"> ORBE DA DESTRUIÇÃO</h3>
             <ul>
-                <li>Munição reduzida de 25 para 6.</li>
-                <li>Velocidade do projétil reduzida de 90m/s para 54m/s (40%).</li>
-                <li>Dano do orbe aumentado de 50 para 75.</li>
-                <li>Nova Mecânica: O orbe agora não pode mais ser recarregado manualmente e nem automaticamente. Agora, ele regenera a sua munição:</li>
-                <ul>
-                    <li>Depois de 0,75s, ele começa a regenerar 1 de munição a cada 0,2s (equivalente a 5 orbes por segundo).</li>
-                </ul>
+                <li>Munição reduzida de 25 para 15.</li>
+                <li>Dano do orbe aumentado de 50 para 55.</li>
             </ul>
             <h3><img src="Habilidades e Perks/Zenyatta - Chute Rápido.png" class="icone-habilidade"> CHUTE RÁPIDO</h3>
             <ul>
-                <li>Dano aumentado de 60 para 90.</li>  
+                <li>Dano aumentado de 60 para 66.</li>  
             </ul>
             <h3><img src="Habilidades e Perks/Zenyatta - Passiva.png" class="icone-habilidade" style="height: 50px;"> NOVA PASSIVA</h3>
             <ul>
