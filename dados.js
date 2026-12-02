@@ -84,6 +84,7 @@ const bancoDeDados = {
             <h3><img src="Habilidades e Perks/Orisa - Fortificar.png" class="icone-habilidade"> FORTIFICAR</h3>
             <ul>
                 <li>Enquanto o Fortificar está ativo, 100% do dano recebido por ela (já após a redução de 45% da habilidade e a mitigação da armadura) é refletido de volta para o atacante, independentemente da distância.</li>
+                <li>Vida extra aumentada de 100 para 150.</li>
             </ul>
             <h3><img src="Habilidades e Perks/Orisa - Giro do Dardo.png" class="icone-habilidade"> GIRO DO DARDO</h3>
             <ul>
@@ -97,6 +98,7 @@ const bancoDeDados = {
             <h3><img src="Habilidades e Perks/Orisa - Rompante Terrano.png" class="icone-habilidade"> ROMPANTE TERRANO</h3>
             <ul>
                 <li>Puxar os inimigos à Orisa agora os atordoa por 0,25s.</li>
+                <li>Vida extra aumentada de 100 para 150.</li>
             </ul>
         `
     },
@@ -106,7 +108,7 @@ const bancoDeDados = {
             <h3>A Pharah foi adicionada aos tanques ofensivos.</h3>
             <h3><img src="Habilidades e Perks/Ícone Ofensivos.png" class="icone-habilidade"> OFENSIVA</h3>
             <ul>
-                <li>Tamanho e hitbox aumentados em 20%.</li>
+                <li>Tamanho e hitbox aumentados em 25%.</li>
                 <li>Vida aumentada de 225 para 400.</li>
                 <li>Velocidade de movimento aumentada de 5,5 para 6,05 (10%).</li>
                 <li>Pharah recebe a passiva reconhecimento dos dps's</li>
@@ -165,7 +167,7 @@ const bancoDeDados = {
             <ul>
                 <li>Tamanho e hitbox reduzidos em 3%.</li>
                 <li>Velocidade de movimento aumentada de 5,5 para 6,05 (10%).</li>
-                <li>Vida base reduzida de 525 para 375.</li>
+                <li>Vida base reduzida de 575 para 425.</li>
             </ul>
             <h3><img src="Habilidades e Perks/Rainha Junker - Grito de Guerra.png" class="icone-habilidade"> GRITO DE GUERRA</h3>
             <ul>
@@ -358,7 +360,7 @@ const bancoDeDados = {
             </ul>
             <h3><img src="Habilidades e Perks/Ramattra - Acelerador do Vazio.png" class="icone-habilidade"> ACELERADOR DO VAZIO</h3>
             <ul>
-                <li>Munição aumentada de 100 para 150.</li>
+                <li>Munição aumentada de 125 para 150.</li>
                 <li>Dano causado reduzido de 5 para 4.</li>
                 <li>Velocidade do projétil aumentada de 80m/s para 160m/s (100%).</li>
             </ul>
